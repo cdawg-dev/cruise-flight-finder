@@ -1,0 +1,394 @@
+{
+  "ports": [
+    {
+      "port_name": "Civitavecchia",
+      "city": "Rome",
+      "country": "Italy",
+      "aliases": ["Civitavecchia, Rome", "Rome (Civitavecchia)", "Civitavecchia (Rome)"],
+      "primary_airport": "FCO",
+      "airports": [
+        {"code": "FCO", "name": "Leonardo da Vinci–Fiumicino Airport", "distance_km": 65, "transfer_time_min": 50, "transfer_type": "Train / Shuttle"},
+        {"code": "CIA", "name": "Rome Ciampino Airport", "distance_km": 85, "transfer_time_min": 75, "transfer_type": "Taxi / Shuttle"}
+      ]
+    },
+    {
+      "port_name": "Port Canaveral",
+      "city": "Orlando",
+      "country": "USA",
+      "aliases": ["Port Canaveral, Florida", "Orlando (Port Canaveral)", "Cape Canaveral"],
+      "primary_airport": "MCO",
+      "airports": [
+        {"code": "MCO", "name": "Orlando International Airport", "distance_km": 72, "transfer_time_min": 45, "transfer_type": "Shuttle / Rideshare"},
+        {"code": "SFB", "name": "Orlando Sanford International Airport", "distance_km": 88, "transfer_time_min": 65, "transfer_type": "Rideshare"},
+        {"code": "MLB", "name": "Melbourne Orlando International Airport", "distance_km": 42, "transfer_time_min": 40, "transfer_type": "Rideshare"}
+      ]
+    },
+    {
+      "port_name": "Miami",
+      "city": "Miami",
+      "country": "USA",
+      "aliases": ["PortMiami", "Miami, Florida", "Port of Miami"],
+      "primary_airport": "MIA",
+      "airports": [
+        {"code": "MIA", "name": "Miami International Airport", "distance_km": 14, "transfer_time_min": 20, "transfer_type": "Metrorail / Rideshare"},
+        {"code": "FLL", "name": "Fort Lauderdale-Hollywood International Airport", "distance_km": 45, "transfer_time_min": 40, "transfer_type": "Brightline / Rideshare"}
+      ]
+    },
+    {
+      "port_name": "Fort Lauderdale",
+      "city": "Fort Lauderdale",
+      "country": "USA",
+      "aliases": ["Port Everglades", "Fort Lauderdale, Florida", "Port Everglades (Fort Lauderdale)"],
+      "primary_airport": "FLL",
+      "airports": [
+        {"code": "FLL", "name": "Fort Lauderdale-Hollywood International Airport", "distance_km": 6, "transfer_time_min": 12, "transfer_type": "Taxi / Rideshare"},
+        {"code": "MIA", "name": "Miami International Airport", "distance_km": 48, "transfer_time_min": 45, "transfer_type": "Brightline / Rideshare"}
+      ]
+    },
+    {
+      "port_name": "Southampton",
+      "city": "Southampton",
+      "country": "United Kingdom",
+      "aliases": ["Southampton, England", "London (Southampton)"],
+      "primary_airport": "LHR",
+      "airports": [
+        {"code": "SOU", "name": "Southampton Airport", "distance_km": 8, "transfer_time_min": 15, "transfer_type": "Taxi / Bus"},
+        {"code": "LHR", "name": "London Heathrow Airport", "distance_km": 105, "transfer_time_min": 75, "transfer_type": "National Express Coach / Train"},
+        {"code": "LGW", "name": "London Gatwick Airport", "distance_km": 140, "transfer_time_min": 95, "transfer_type": "Train / Coach"}
+      ]
+    },
+    {
+      "port_name": "Dover",
+      "city": "Dover",
+      "country": "United Kingdom",
+      "aliases": ["Dover, England", "London (Dover)"],
+      "primary_airport": "LGW",
+      "airports": [
+        {"code": "LGW", "name": "London Gatwick Airport", "distance_km": 120, "transfer_time_min": 90, "transfer_type": "Train / Coach"},
+        {"code": "LHR", "name": "London Heathrow Airport", "distance_km": 160, "transfer_time_min": 115, "transfer_type": "Train / Coach"}
+      ]
+    },
+    {
+      "port_name": "Barcelona",
+      "city": "Barcelona",
+      "country": "Spain",
+      "aliases": ["Barcelona, Spain", "Port de Barcelona"],
+      "primary_airport": "BCN",
+      "airports": [
+        {"code": "BCN", "name": "Josep Tarradellas Barcelona-El Prat Airport", "distance_km": 15, "transfer_time_min": 20, "transfer_type": "Aerobus / Taxi / Metro"}
+      ]
+    },
+    {
+      "port_name": "Venice",
+      "city": "Venice",
+      "country": "Italy",
+      "aliases": ["Venice, Italy", "Marghera (Venice)", "Ravenna (Venice)", "Trieste (Venice)"],
+      "primary_airport": "VCE",
+      "airports": [
+        {"code": "VCE", "name": "Venice Marco Polo Airport", "distance_km": 14, "transfer_time_min": 20, "transfer_type": "Water bus / Bus"},
+        {"code": "TSF", "name": "Treviso Airport", "distance_km": 35, "transfer_time_min": 40, "transfer_type": "Shuttle bus"},
+        {"code": "BLQ", "name": "Bologna Guglielmo Marconi Airport", "distance_km": 85, "transfer_time_min": 75, "transfer_type": "Train (for Ravenna)"}
+      ]
+    },
+    {
+      "port_name": "Piraeus",
+      "city": "Athens",
+      "country": "Greece",
+      "aliases": ["Piraeus, Athens", "Athens (Piraeus)", "Piraeus, Greece"],
+      "primary_airport": "ATH",
+      "airports": [
+        {"code": "ATH", "name": "Athens International Airport", "distance_km": 48, "transfer_time_min": 45, "transfer_type": "Metro Line 3 / Express Bus X96"}
+      ]
+    },
+    {
+      "port_name": "Sydney",
+      "city": "Sydney",
+      "country": "Australia",
+      "aliases": ["Sydney, Australia", "Circular Quay (Sydney)", "White Bay (Sydney)"],
+      "primary_airport": "SYD",
+      "airports": [
+        {"code": "SYD", "name": "Sydney Kingsford Smith Airport", "distance_km": 14, "transfer_time_min": 25, "transfer_type": "Airport Link Train / Taxi"}
+      ]
+    },
+    {
+      "port_name": "Honolulu",
+      "city": "Honolulu",
+      "country": "USA",
+      "aliases": ["Honolulu, Hawaii", "Oahu (Honolulu)"],
+      "primary_airport": "HNL",
+      "airports": [
+        {"code": "HNL", "name": "Daniel K. Inouye International Airport", "distance_km": 9, "transfer_time_min": 15, "transfer_type": "Skyline / Taxi / Rideshare"}
+      ]
+    },
+    {
+      "port_name": "Vancouver",
+      "city": "Vancouver",
+      "country": "Canada",
+      "aliases": ["Vancouver, BC", "Vancouver, Canada", "Canada Place (Vancouver)"],
+      "primary_airport": "YVR",
+      "airports": [
+        {"code": "YVR", "name": "Vancouver International Airport", "distance_km": 14, "transfer_time_min": 25, "transfer_type": "Canada Line SkyTrain (direct)"}
+      ]
+    },
+    {
+      "port_name": "Seattle",
+      "city": "Seattle",
+      "country": "USA",
+      "aliases": ["Seattle, Washington", "Pier 66 (Seattle)", "Pier 91 (Seattle)"],
+      "primary_airport": "SEA",
+      "airports": [
+        {"code": "SEA", "name": "Seattle-Tacoma International Airport", "distance_km": 24, "transfer_time_min": 30, "transfer_type": "Link Light Rail / Shuttle"}
+      ]
+    },
+    {
+      "port_name": "Galveston",
+      "city": "Galveston",
+      "country": "USA",
+      "aliases": ["Galveston, Texas", "Houston (Galveston)"],
+      "primary_airport": "HOU",
+      "airports": [
+        {"code": "HOU", "name": "William P. Hobby Airport", "distance_km": 65, "transfer_time_min": 50, "transfer_type": "Cruise Shuttle / Rideshare"},
+        {"code": "IAH", "name": "George Bush Intercontinental Airport", "distance_km": 115, "transfer_time_min": 75, "transfer_type": "Cruise Shuttle / Rideshare"}
+      ]
+    },
+    {
+      "port_name": "New Orleans",
+      "city": "New Orleans",
+      "country": "USA",
+      "aliases": ["New Orleans, Louisiana", "Port of New Orleans"],
+      "primary_airport": "MSY",
+      "airports": [
+        {"code": "MSY", "name": "Louis Armstrong New Orleans International Airport", "distance_km": 24, "transfer_time_min": 25, "transfer_type": "Taxi / Rideshare"}
+      ]
+    },
+    {
+      "port_name": "Tampa",
+      "city": "Tampa",
+      "country": "USA",
+      "aliases": ["Tampa, Florida", "Port Tampa Bay"],
+      "primary_airport": "TPA",
+      "airports": [
+        {"code": "TPA", "name": "Tampa International Airport", "distance_km": 15, "transfer_time_min": 20, "transfer_type": "Taxi / Rideshare"}
+      ]
+    },
+    {
+      "port_name": "San Juan",
+      "city": "San Juan",
+      "country": "Puerto Rico",
+      "aliases": ["San Juan, Puerto Rico", "Old San Juan Pier", "Pan American Pier"],
+      "primary_airport": "SJU",
+      "airports": [
+        {"code": "SJU", "name": "Luis Muñoz Marín International Airport", "distance_km": 12, "transfer_time_min": 15, "transfer_type": "Taxi / Rideshare"}
+      ]
+    },
+    {
+      "port_name": "Bridgetown",
+      "city": "Bridgetown",
+      "country": "Barbados",
+      "aliases": ["Bridgetown, Barbados", "Barbados"],
+      "primary_airport": "BGI",
+      "airports": [
+        {"code": "BGI", "name": "Grantley Adams International Airport", "distance_km": 18, "transfer_time_min": 30, "transfer_type": "Taxi / Shuttle"}
+      ]
+    },
+    {
+      "port_name": "Papeete",
+      "city": "Papeete",
+      "country": "French Polynesia",
+      "aliases": ["Papeete, Tahiti", "Tahiti (Papeete)"],
+      "primary_airport": "PPT",
+      "airports": [
+        {"code": "PPT", "name": "Fa'a'ā International Airport", "distance_km": 6, "transfer_time_min": 12, "transfer_type": "Taxi"}
+      ]
+    },
+    {
+      "port_name": "Marseille",
+      "city": "Marseille",
+      "country": "France",
+      "aliases": ["Marseille, France", "Grand Port Maritime de Marseille"],
+      "primary_airport": "MRS",
+      "airports": [
+        {"code": "MRS", "name": "Marseille Provence Airport", "distance_km": 22, "transfer_time_min": 25, "transfer_type": "Airport Shuttle / Taxi"}
+      ]
+    },
+    {
+      "port_name": "Cadiz",
+      "city": "Cadiz",
+      "country": "Spain",
+      "aliases": ["Cadiz, Spain", "Cádiz"],
+      "primary_airport": "SVQ",
+      "airports": [
+        {"code": "XRY", "name": "Jerez Airport", "distance_km": 42, "transfer_time_min": 35, "transfer_type": "Train / Taxi"},
+        {"code": "SVQ", "name": "Seville Airport", "distance_km": 125, "transfer_time_min": 80, "transfer_type": "Train / Shuttle"}
+      ]
+    },
+    {
+      "port_name": "Fort-de-France",
+      "city": "Fort-de-France",
+      "country": "Martinique",
+      "aliases": ["Fort-de-France, Martinique", "Martinique"],
+      "primary_airport": "FDF",
+      "airports": [
+        {"code": "FDF", "name": "Martinique Aimé Césaire International Airport", "distance_km": 10, "transfer_time_min": 18, "transfer_type": "Taxi"}
+      ]
+    },
+    {
+      "port_name": "San Diego",
+      "city": "San Diego",
+      "country": "USA",
+      "aliases": ["San Diego, California", "Port of San Diego"],
+      "primary_airport": "SAN",
+      "airports": [
+        {"code": "SAN", "name": "San Diego International Airport", "distance_km": 4, "transfer_time_min": 8, "transfer_type": "Taxi / Rideshare"}
+      ]
+    },
+    {
+      "port_name": "New York",
+      "city": "New York",
+      "country": "USA",
+      "aliases": ["Manhattan Cruise Terminal", "Brooklyn Cruise Terminal", "Cape Liberty (Bayonne)", "New York, NY", "Bayonne, NJ"],
+      "primary_airport": "EWR",
+      "airports": [
+        {"code": "EWR", "name": "Newark Liberty International Airport", "distance_km": 16, "transfer_time_min": 25, "transfer_type": "Taxi / Train"},
+        {"code": "JFK", "name": "John F. Kennedy International Airport", "distance_km": 30, "transfer_time_min": 45, "transfer_type": "AirTrain / Taxi"},
+        {"code": "LGA", "name": "LaGuardia Airport", "distance_km": 18, "transfer_time_min": 35, "transfer_type": "Taxi / Bus"}
+      ]
+    },
+    {
+      "port_name": "Singapore",
+      "city": "Singapore",
+      "country": "Singapore",
+      "aliases": ["Marina Bay Cruise Centre", "Singapore Cruise Centre"],
+      "primary_airport": "SIN",
+      "airports": [
+        {"code": "SIN", "name": "Singapore Changi Airport", "distance_km": 20, "transfer_time_min": 25, "transfer_type": "MRT / Taxi"}
+      ]
+    },
+    {
+      "port_name": "Yokohama",
+      "city": "Tokyo / Yokohama",
+      "country": "Japan",
+      "aliases": ["Yokohama, Japan", "Tokyo (Yokohama)", "Osanbashi Pier"],
+      "primary_airport": "HND",
+      "airports": [
+        {"code": "HND", "name": "Tokyo Haneda Airport", "distance_km": 24, "transfer_time_min": 30, "transfer_type": "Keikyu Line Train / Limousine Bus"},
+        {"code": "NRT", "name": "Narita International Airport", "distance_km": 88, "transfer_time_min": 80, "transfer_type": "Narita Express / Bus"}
+      ]
+    },
+    {
+      "port_name": "Auckland",
+      "city": "Auckland",
+      "country": "New Zealand",
+      "aliases": ["Auckland, New Zealand", "Queens Wharf (Auckland)"],
+      "primary_airport": "AKL",
+      "airports": [
+        {"code": "AKL", "name": "Auckland Airport", "distance_km": 22, "transfer_time_min": 35, "transfer_type": "SkyDrive Bus / Taxi"}
+      ]
+    },
+    {
+      "port_name": "Genoa",
+      "city": "Genoa",
+      "country": "Italy",
+      "aliases": ["Genoa, Italy", "Genova", "Port of Genoa"],
+      "primary_airport": "GOA",
+      "airports": [
+        {"code": "GOA", "name": "Genoa Cristoforo Colombo Airport", "distance_km": 8, "transfer_time_min": 15, "transfer_type": "Volabus / Taxi"},
+        {"code": "MXP", "name": "Milan Malpensa Airport", "distance_km": 180, "transfer_time_min": 110, "transfer_type": "Train / Shuttle"}
+      ]
+    },
+    {
+      "port_name": "Naples",
+      "city": "Naples",
+      "country": "Italy",
+      "aliases": ["Naples, Italy", "Napoli", "Molo Beverello"],
+      "primary_airport": "NAP",
+      "airports": [
+        {"code": "NAP", "name": "Naples International Airport", "distance_km": 7, "transfer_time_min": 18, "transfer_type": "Alibus / Taxi"}
+      ]
+    },
+    {
+      "port_name": "Lisbon",
+      "city": "Lisbon",
+      "country": "Portugal",
+      "aliases": ["Lisbon, Portugal", "Lisboa", "Santa Apolonia Cruise Terminal"],
+      "primary_airport": "LIS",
+      "airports": [
+        {"code": "LIS", "name": "Humberto Delgado Airport (Lisbon)", "distance_km": 8, "transfer_time_min": 20, "transfer_type": "Metro / Taxi"}
+      ]
+    },
+    {
+      "port_name": "Hamburg",
+      "city": "Hamburg",
+      "country": "Germany",
+      "aliases": ["Hamburg, Germany", "HafenCity", "Altona Cruise Center"],
+      "primary_airport": "HAM",
+      "airports": [
+        {"code": "HAM", "name": "Hamburg Airport", "distance_km": 12, "transfer_time_min": 25, "transfer_type": "S-Bahn / Taxi"}
+      ]
+    },
+    {
+      "port_name": "Copenhagen",
+      "city": "Copenhagen",
+      "country": "Denmark",
+      "aliases": ["Copenhagen, Denmark", "Oceankaj (Copenhagen)", "Langelinie"],
+      "primary_airport": "CPH",
+      "airports": [
+        {"code": "CPH", "name": "Copenhagen Airport, Kastrup", "distance_km": 14, "transfer_time_min": 25, "transfer_type": "Metro / Train / Taxi"}
+      ]
+    },
+    {
+      "port_name": "Dubai",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "aliases": ["Dubai, UAE", "Port Rashid (Dubai)", "Dubai Harbour"],
+      "primary_airport": "DXB",
+      "airports": [
+        {"code": "DXB", "name": "Dubai International Airport", "distance_km": 14, "transfer_time_min": 20, "transfer_type": "Taxi / Metro"},
+        {"code": "DWC", "name": "Al Maktoum International Airport", "distance_km": 55, "transfer_time_min": 50, "transfer_type": "Taxi"}
+      ]
+    },
+    {
+      "port_name": "Los Angeles",
+      "city": "Los Angeles",
+      "country": "USA",
+      "aliases": ["San Pedro, California", "Long Beach, California", "Port of Los Angeles", "Los Angeles (San Pedro)"],
+      "primary_airport": "LAX",
+      "airports": [
+        {"code": "LAX", "name": "Los Angeles International Airport", "distance_km": 32, "transfer_time_min": 35, "transfer_type": "Rideshare / Shuttle"},
+        {"code": "LGB", "name": "Long Beach Airport", "distance_km": 18, "transfer_time_min": 20, "transfer_type": "Rideshare"}
+      ]
+    },
+    {
+      "port_name": "Panama City",
+      "city": "Panama City",
+      "country": "Panama",
+      "aliases": ["Panama City, Panama", "Fuerte Amador", "Colon, Panama"],
+      "primary_airport": "PTY",
+      "airports": [
+        {"code": "PTY", "name": "Tocumen International Airport", "distance_km": 30, "transfer_time_min": 35, "transfer_type": "Taxi / Shuttle"}
+      ]
+    },
+    {
+      "port_name": "La Romana",
+      "city": "La Romana",
+      "country": "Dominican Republic",
+      "aliases": ["La Romana, Dominican Republic"],
+      "primary_airport": "LRM",
+      "airports": [
+        {"code": "LRM", "name": "La Romana International Airport", "distance_km": 8, "transfer_time_min": 15, "transfer_type": "Taxi"},
+        {"code": "PUJ", "name": "Punta Cana International Airport", "distance_km": 75, "transfer_time_min": 55, "transfer_type": "Shuttle / Taxi"},
+        {"code": "SDQ", "name": "Las Américas International Airport (Santo Domingo)", "distance_km": 110, "transfer_time_min": 75, "transfer_type": "Shuttle / Taxi"}
+      ]
+    },
+    {
+      "port_name": "Pointe-a-Pitre",
+      "city": "Pointe-a-Pitre",
+      "country": "Guadeloupe",
+      "aliases": ["Pointe-à-Pitre", "Pointe-a-Pitre, Guadeloupe"],
+      "primary_airport": "PTP",
+      "airports": [
+        {"code": "PTP", "name": "Pointe-à-Pitre International Airport", "distance_km": 5, "transfer_time_min": 12, "transfer_type": "Taxi"}
+      ]
+    }
+  ]
+}

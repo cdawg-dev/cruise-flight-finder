@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: pakiki-cruise-api
+    env: python
+    region: oregon
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: KIWI_API_KEY
+        sync: false
+      - key: KIWI_AFFILIATE_ID
+        value: pakiki_travel
+      - key: SCRAPE_INTERVAL_HOURS
+        value: "24"

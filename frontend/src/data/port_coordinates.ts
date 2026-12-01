@@ -1,0 +1,228 @@
+export interface PortCoord {
+  lat: number;
+  lng: number;
+}
+
+export const PORT_COORDS: Record<string, PortCoord> = {
+  // North America & Caribbean
+  "miami": { lat: 25.7617, lng: -80.1918 },
+  "fort lauderdale": { lat: 26.1224, lng: -80.1373 },
+  "port canaveral": { lat: 28.4116, lng: -80.6128 },
+  "tampa": { lat: 27.9506, lng: -82.4572 },
+  "key west": { lat: 24.5551, lng: -81.7799 },
+  "new orleans": { lat: 29.9511, lng: -90.0715 },
+  "galveston": { lat: 29.3013, lng: -94.7977 },
+  "houston": { lat: 29.7604, lng: -95.3698 },
+  "new york": { lat: 40.7128, lng: -74.0060 },
+  "brooklyn": { lat: 40.6782, lng: -73.9442 },
+  "manhattan": { lat: 40.7831, lng: -73.9712 },
+  "cape liberty": { lat: 40.6659, lng: -74.0729 },
+  "bayonne": { lat: 40.6687, lng: -74.1143 },
+  "boston": { lat: 42.3601, lng: -71.0589 },
+  "baltimore": { lat: 39.2904, lng: -76.6122 },
+  "norfolk": { lat: 36.8508, lng: -76.2859 },
+  "seattle": { lat: 47.6062, lng: -122.3321 },
+  "vancouver": { lat: 49.2827, lng: -123.1207 },
+  "victoria": { lat: 48.4284, lng: -123.3656 },
+  "san francisco": { lat: 37.7749, lng: -122.4194 },
+  "los angeles": { lat: 33.7432, lng: -118.2673 },
+  "san pedro": { lat: 33.7361, lng: -118.2922 },
+  "long beach": { lat: 33.7701, lng: -118.1937 },
+  "san diego": { lat: 32.7157, lng: -117.1611 },
+  "honolulu": { lat: 21.3069, lng: -157.8583 },
+  "kahului": { lat: 20.8893, lng: -156.4729 },
+  "hilo": { lat: 19.7297, lng: -155.0900 },
+  "nassau": { lat: 25.0480, lng: -77.3554 },
+  "freeport": { lat: 26.5333, lng: -78.7000 },
+  "cozumel": { lat: 20.5102, lng: -86.9480 },
+  "costa maya": { lat: 18.7167, lng: -87.7000 },
+  "roatan": { lat: 16.3187, lng: -86.5240 },
+  "belize": { lat: 17.2510, lng: -88.7590 },
+  "grand cayman": { lat: 19.3222, lng: -81.2409 },
+  "george town": { lat: 19.2951, lng: -81.3813 },
+  "ochorios": { lat: 18.4074, lng: -77.1031 },
+  "montego bay": { lat: 18.4762, lng: -77.8939 },
+  "san juan": { lat: 18.4655, lng: -66.1057 },
+  "st thomas": { lat: 18.3381, lng: -64.8941 },
+  "charlotte amalie": { lat: 18.3419, lng: -64.9307 },
+  "st maarten": { lat: 18.0425, lng: -63.0548 },
+  "philipsburg": { lat: 18.0255, lng: -63.0450 },
+  "antigua": { lat: 17.0747, lng: -61.8175 },
+  "st john's": { lat: 17.1274, lng: -61.8468 },
+  "barbados": { lat: 13.1939, lng: -59.5432 },
+  "bridgetown": { lat: 13.1132, lng: -59.5988 },
+  "st lucia": { lat: 14.0101, lng: -60.9875 },
+  "castries": { lat: 14.0101, lng: -60.9875 },
+  "la romana": { lat: 18.4274, lng: -68.9728 },
+  "puerto plata": { lat: 19.7934, lng: -70.6884 },
+  "bermuda": { lat: 32.3078, lng: -64.7505 },
+  "kings wharf": { lat: 32.3275, lng: -64.8336 },
+
+  // Central & South America & Mexico
+  "cabo san lucas": { lat: 22.8905, lng: -109.9167 },
+  "puerto vallarta": { lat: 20.6534, lng: -105.2253 },
+  "mazatlan": { lat: 23.2494, lng: -106.4111 },
+  "ensenada": { lat: 31.8667, lng: -116.5997 },
+  "puerto quetzal": { lat: 13.9165, lng: -90.7944 },
+  "puntarenas": { lat: 9.9772, lng: -84.8395 },
+  "puerto limon": { lat: 9.9908, lng: -83.0373 },
+  "panama canal": { lat: 9.0800, lng: -79.6800 },
+  "colon": { lat: 9.3547, lng: -79.9013 },
+  "panama city": { lat: 8.9824, lng: -79.5199 },
+  "cartagena": { lat: 10.3910, lng: -75.4794 },
+  "lima": { lat: -12.0464, lng: -77.0428 },
+  "callao": { lat: -12.0565, lng: -77.1181 },
+  "valparaiso": { lat: -33.0458, lng: -71.6197 },
+  "santiago": { lat: -33.4489, lng: -70.6693 },
+  "puerto montt": { lat: -41.4693, lng: -72.9424 },
+  "punta arenas": { lat: -53.1638, lng: -70.9171 },
+  "ushuaia": { lat: -54.8019, lng: -68.3030 },
+  "buenos aires": { lat: -34.6037, lng: -58.3816 },
+  "montevideo": { lat: -34.9011, lng: -56.1645 },
+  "rio de janeiro": { lat: -22.9068, lng: -43.1729 },
+  "santos": { lat: -23.9618, lng: -46.3322 },
+  "salvador": { lat: -12.9777, lng: -38.5016 },
+
+  // Transatlantic & Atlantic Islands
+  "ponta delgada": { lat: 37.7412, lng: -25.6756 },
+  "azores": { lat: 37.7412, lng: -25.6756 },
+  "funchal": { lat: 32.6669, lng: -16.9241 },
+  "madeira": { lat: 32.6669, lng: -16.9241 },
+  "tenerife": { lat: 28.4636, lng: -16.2518 },
+  "santa cruz": { lat: 28.4636, lng: -16.2518 },
+  "las palmas": { lat: 28.1235, lng: -15.4366 },
+  "gran canaria": { lat: 28.1235, lng: -15.4366 },
+  "arrecife": { lat: 28.9630, lng: -13.5477 },
+  "lanzarote": { lat: 28.9630, lng: -13.5477 },
+
+  // Europe & Mediterranean
+  "southampton": { lat: 50.9097, lng: -1.4044 },
+  "london": { lat: 51.5074, lng: -0.1278 },
+  "dover": { lat: 51.1279, lng: 1.3134 },
+  "tilbury": { lat: 51.4614, lng: 0.3582 },
+  "liverpool": { lat: 53.4084, lng: -2.9916 },
+  "le havre": { lat: 49.4944, lng: 0.1079 },
+  "cherbourg": { lat: 49.6337, lng: -1.6221 },
+  "marseille": { lat: 43.2965, lng: 5.3698 },
+  "nice": { lat: 43.7102, lng: 7.2620 },
+  "cannes": { lat: 43.5528, lng: 7.0174 },
+  "barcelona": { lat: 41.3851, lng: 2.1734 },
+  "valencia": { lat: 39.4699, lng: -0.3763 },
+  "malaga": { lat: 36.7213, lng: -4.4214 },
+  "cadiz": { lat: 36.5271, lng: -6.2886 },
+  "palma de mallorca": { lat: 39.5696, lng: 2.6502 },
+  "ibiza": { lat: 38.9067, lng: 1.4206 },
+  "lisbon": { lat: 38.7223, lng: -9.1393 },
+  "porto": { lat: 41.1579, lng: -8.6291 },
+  "leixoes": { lat: 41.1856, lng: -8.6942 },
+  "vigo": { lat: 42.2406, lng: -8.7207 },
+  "civitavecchia": { lat: 42.0942, lng: 11.7996 },
+  "rome": { lat: 41.9028, lng: 12.4964 },
+  "genoa": { lat: 44.4056, lng: 8.9463 },
+  "savona": { lat: 44.3079, lng: 8.4811 },
+  "livorno": { lat: 43.5485, lng: 10.3106 },
+  "florence": { lat: 43.7696, lng: 11.2558 },
+  "naples": { lat: 40.8518, lng: 14.2681 },
+  "palermo": { lat: 38.1157, lng: 13.3615 },
+  "venice": { lat: 45.4408, lng: 12.3155 },
+  "trieste": { lat: 45.6495, lng: 13.7768 },
+  "ravenna": { lat: 44.4184, lng: 12.2035 },
+  "bari": { lat: 41.1171, lng: 16.8719 },
+  "dubrovnik": { lat: 42.6507, lng: 18.0944 },
+  "split": { lat: 43.5081, lng: 16.4402 },
+  "kotor": { lat: 42.4247, lng: 18.7712 },
+  "corfu": { lat: 39.6243, lng: 19.9217 },
+  "santorini": { lat: 36.3932, lng: 25.4615 },
+  "mykonos": { lat: 37.4467, lng: 25.3289 },
+  "piraeus": { lat: 37.9475, lng: 23.6420 },
+  "athens": { lat: 37.9838, lng: 23.7275 },
+  "heraklion": { lat: 35.3387, lng: 25.1442 },
+  "rhodes": { lat: 36.4341, lng: 28.2176 },
+  "kusadasi": { lat: 37.8579, lng: 27.2610 },
+  "istanbul": { lat: 41.0082, lng: 28.9784 },
+  "copenhagen": { lat: 55.6761, lng: 12.5683 },
+  "amsterdam": { lat: 52.3676, lng: 4.9041 },
+  "rotterdam": { lat: 51.9244, lng: 4.4777 },
+  "hamburg": { lat: 53.5511, lng: 9.9937 },
+  "kiel": { lat: 54.3233, lng: 10.1228 },
+  "warnemunde": { lat: 54.1788, lng: 12.0839 },
+  "bremerhaven": { lat: 53.5396, lng: 8.5809 },
+  "oslo": { lat: 59.9139, lng: 10.7522 },
+  "bergen": { lat: 60.3913, lng: 5.3221 },
+  "stockholm": { lat: 59.3293, lng: 18.0686 },
+  "helsinki": { lat: 60.1699, lng: 24.9384 },
+  "tallinn": { lat: 59.4370, lng: 24.7536 },
+  "reykjavik": { lat: 64.1466, lng: -21.9426 },
+
+  // Asia, Middle East & Oceania
+  "dubai": { lat: 25.2048, lng: 55.2708 },
+  "abu dhabi": { lat: 24.4539, lng: 54.3773 },
+  "doha": { lat: 25.2854, lng: 51.5310 },
+  "muscat": { lat: 23.5880, lng: 58.3829 },
+  "singapore": { lat: 1.3521, lng: 103.8198 },
+  "kuala lumpur": { lat: 3.1390, lng: 101.6869 },
+  "port klang": { lat: 3.0000, lng: 101.4000 },
+  "penang": { lat: 5.4164, lng: 100.3327 },
+  "phuket": { lat: 7.8804, lng: 98.3923 },
+  "bangkok": { lat: 13.7563, lng: 100.5018 },
+  "laem chabang": { lat: 13.0833, lng: 100.9167 },
+  "ho chi minh": { lat: 10.8231, lng: 106.6297 },
+  "hong kong": { lat: 22.3193, lng: 114.1694 },
+  "taipei": { lat: 25.0330, lng: 121.5654 },
+  "keelung": { lat: 25.1276, lng: 121.7392 },
+  "shanghai": { lat: 31.2304, lng: 121.4737 },
+  "tokyo": { lat: 35.6762, lng: 139.6503 },
+  "yokohama": { lat: 35.4437, lng: 139.6380 },
+  "kobe": { lat: 34.6901, lng: 135.1955 },
+  "osaka": { lat: 34.6937, lng: 135.5023 },
+  "sydney": { lat: -33.8688, lng: 151.2093 },
+  "melbourne": { lat: -37.8136, lng: 144.9631 },
+  "brisbane": { lat: -27.4698, lng: 153.0251 },
+  "fremantle": { lat: -32.0569, lng: 115.7439 },
+  "perth": { lat: -31.9505, lng: 115.8605 },
+  "cairns": { lat: -16.9186, lng: 145.7781 },
+  "auckland": { lat: -36.8485, lng: 174.7633 },
+  "wellington": { lat: -41.2865, lng: 174.7762 },
+  "christchurch": { lat: -43.5321, lng: 172.6362 },
+  "dunedin": { lat: -45.8788, lng: 170.5028 },
+  "napier": { lat: -39.4928, lng: 176.9120 },
+  "tauranga": { lat: -37.6878, lng: 176.1651 },
+  "milford sound": { lat: -44.6715, lng: 167.9261 },
+  "bay of islands": { lat: -35.2500, lng: 174.1500 },
+  "queenstown": { lat: -45.0312, lng: 168.6626 },
+  "suva": { lat: -18.1248, lng: 178.4501 },
+  "apia": { lat: -13.8333, lng: -171.7667 },
+  "noumea": { lat: -22.2758, lng: 166.4580 },
+  "isle of pines": { lat: -22.6167, lng: 167.4833 },
+  "mystery island": { lat: -20.2500, lng: 169.8167 },
+  "papeete": { lat: -17.5516, lng: -149.5585 },
+  "tahiti": { lat: -17.6509, lng: -149.4260 },
+  "bora bora": { lat: -16.5004, lng: -151.7415 }
+};
+
+export function getPortCoords(portStr: string): PortCoord | null {
+  if (!portStr) return null;
+  const lower = portStr.toLowerCase();
+
+  // 1. Direct match with keys
+  for (const [key, coords] of Object.entries(PORT_COORDS)) {
+    if (lower.includes(key)) {
+      return coords;
+    }
+  }
+
+  // 2. Tokenized match (e.g. "Miami, Florida" -> check "miami")
+  const parts = lower.split(/[,()\-–]/).map((s) => s.trim()).filter(Boolean);
+  for (const part of parts) {
+    if (PORT_COORDS[part]) {
+      return PORT_COORDS[part];
+    }
+    for (const [key, coords] of Object.entries(PORT_COORDS)) {
+      if (part.includes(key) || key.includes(part)) {
+        return coords;
+      }
+    }
+  }
+
+  return null;
+}

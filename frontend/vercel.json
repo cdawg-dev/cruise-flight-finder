@@ -1,0 +1,14 @@
+{
+  "env": {
+    "NEXT_PUBLIC_API_URL": "https://pakiki-cruise-api.onrender.com"
+  },
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Frame-Options", "value": "ALLOWALL" },
+        { "key": "Content-Security-Policy", "value": "frame-ancestors *" }
+      ]
+    }
+  ]
+}
